@@ -9,6 +9,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Java+Developer;Spring+Boot+%7C+MySQL+%7C+DSA;Building+web+applications;Problem+Solving+%7C+DSA" alt="Typing SVG" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=googlechrome&logoColor=white)](https://muse.ai/s/niranjan-reddy-portfolio-qxh7aoiemd28/j0fsb8Jycgu9V3lK0zEoRHnNphm10BP0xOdw-yHbkcY)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/niranjanreddy-pullagurla-19316537)
 [![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:niranjanreddypullagurla123@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niranjanreddypullagurla)
 
